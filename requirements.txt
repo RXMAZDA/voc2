@@ -1,0 +1,15 @@
+# Core framework
+Flask==3.0.3
+flask-pymongo==2.3.0
+python-dotenv==1.0.1
+
+# Machine learning stack
+scikit-learn==1.1.3
+joblib==1.4.2
+numpy==2.1.3
+pandas==2.2.3
+Flask-Cors==4.0.1
+
+# Optional utilities
+gunicorn==22.0.0        # For production deployment (e.g., on Render / Railway / EC2)
+dnspython==2.6.1        # Required by MongoDB Atlas connection strings
